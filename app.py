@@ -35,7 +35,7 @@ from arcndh2.reports import generate_interpretation, generate_markdown_report
 
 
 st.set_page_config(
-    page_title="Arc ND/H2 Optimizer",
+    page_title="NanoDiamond Analytics",
     page_icon="H2",
     layout="wide",
 )
