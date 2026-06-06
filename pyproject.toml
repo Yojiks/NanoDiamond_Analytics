@@ -3,12 +3,12 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "arc-nd-h2-optimizer"
+name = "nanodiamond-analytics"
 version = "0.1.0"
-description = "Расчетная оптимизация режимов дугового разряда в жидких углеводородах для H2 и углеродной нанофазы."
+description = "Nanodiamond data analysis and report generation toolkit."
 readme = "README.md"
 requires-python = ">=3.11"
-authors = [{ name = "arc_nd_h2_optimizer" }]
+authors = [{ name = "NanoDiamond Analytics" }]
 dependencies = [
     "numpy>=1.24",
     "pandas>=2.0",
