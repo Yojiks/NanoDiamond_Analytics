@@ -9,6 +9,18 @@ description = "Nanodiamond data analysis and report generation toolkit."
 readme = "README.md"
 requires-python = ">=3.11"
 authors = [{ name = "NanoDiamond Analytics" }]
+keywords = [
+    "nanodiamonds",
+    "hydrogen",
+    "data-analysis",
+    "optimization",
+    "streamlit",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering",
+]
 dependencies = [
     "numpy>=1.24",
     "pandas>=2.0",
