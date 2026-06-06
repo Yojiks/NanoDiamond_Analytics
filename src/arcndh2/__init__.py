@@ -12,6 +12,8 @@ from arcndh2.models import (
     ScoreWeights,
 )
 
+__version__ = "0.1.0"
+
 __all__ = [
     "DiagnosticsFlags",
     "ExperimentInput",
@@ -21,5 +23,6 @@ __all__ = [
     "OptimizationBounds",
     "OptimizationResult",
     "ScoreWeights",
+    "__version__",
     "calculate_experiment",
 ]
