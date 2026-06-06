@@ -1,0 +1,6 @@
+parameter,min,max,points,unit
+current_A,50,200,7,A
+voltage_V,20,80,5,V
+time_s,60,600,5,s
+gap_mm,0.2,3.0,5,mm
+argon_flow_sccm,0,200,3,sccm
