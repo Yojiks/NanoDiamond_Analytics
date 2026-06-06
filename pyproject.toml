@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arc-nd-h2-optimizer"
+version = "0.1.0"
+description = "Расчетная оптимизация режимов дугового разряда в жидких углеводородах для H2 и углеродной нанофазы."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "arc_nd_h2_optimizer" }]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+    "pydantic>=2.0",
+    "matplotlib>=3.7",
+    "plotly>=5.18",
+    "streamlit>=1.30",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.black]
+line-length = 88
+target-version = ["py311"]
